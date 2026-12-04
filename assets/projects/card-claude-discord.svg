@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150" width="420" height="150" role="img" aria-label="claude-discord-status-download Project Cover">
+  <defs>
+    <linearGradient id="bg-rpc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#151936"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="420" height="150" rx="10" fill="url(#bg-rpc)"/>
+  <rect x="0.5" y="0.5" width="419" height="149" rx="9.5" fill="none" stroke="#334155" stroke-width="1"/>
+
+  <!-- Discord Rich Presence Mini Card -->
+  <g transform="translate(248, 28)">
+    <rect x="0" y="0" width="152" height="94" rx="8" fill="#111827" stroke="#5865F2" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="12" y="19" font-size="9" font-weight="700" fill="#818cf8" class="mono">PLAYING A GAME</text>
+    <rect x="12" y="28" width="38" height="38" rx="8" fill="#5865F2" fill-opacity="0.25" stroke="#5865F2" stroke-width="1"/>
+    <circle cx="31" cy="47" r="10" fill="#d97757"/>
+    <circle cx="46" cy="62" r="5.5" fill="#22c55e" stroke="#111827" stroke-width="2"/>
+    <text x="58" y="42" font-size="11.5" font-weight="700" fill="#f8fafc" class="mono">Claude</text>
+    <text x="58" y="57" font-size="9.5" fill="#cbd5e1" class="mono">Active Session</text>
+    <text x="58" y="71" font-size="9" fill="#4ade80" class="mono">00:42 elapsed</text>
+  </g>
+
+  <rect x="20" y="20" width="114" height="22" rx="11" fill="#0f172a" stroke="#5865F2" stroke-opacity="0.65" stroke-width="1"/>
+  <text x="32" y="34.5" font-size="10" fill="#a5b4fc" font-weight="600" class="mono">DISCORD RPC</text>
+
+  <text x="20" y="76" font-size="17" fill="#f8fafc" class="sans">claude-discord-</text>
+  <text x="20" y="96" font-size="17" fill="#f8fafc" class="sans">status-download</text>
+  <text x="20" y="116" font-size="11" fill="#94a3b8" class="mono">Live Activity Presence</text>
+  <rect x="20" y="128" width="44" height="3" rx="1.5" fill="#5865F2"/>
+  <rect x="68" y="128" width="22" height="3" rx="1.5" fill="#22c55e"/>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-label="[::Coding.cpp] Tech Dashboard Banner">
+  <defs>
+    <linearGradient id="cyber-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="52%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#171232"/>
+    </linearGradient>
+    <linearGradient id="neon-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="cube-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="wave-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#38bdf8" fill-opacity="0.15"/>
+    </pattern>
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: -0.6px; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", Helvetica, Arial, sans-serif; }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes floatCube {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
+      }
+      .glow-badge { animation: pulseGlow 2.4s ease-in-out infinite; }
+      .cube-group { animation: floatCube 5.5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="900" height="230" rx="14" fill="url(#cyber-bg)"/>
+  <rect width="900" height="230" rx="14" fill="url(#dots)"/>
+
+  <!-- Cyber wave accent -->
+  <path d="M 0 182 Q 190 144 370 176 T 730 162 T 900 148 L 900 230 L 0 230 Z" fill="url(#wave-fill)"/>
+  <path d="M 0 182 Q 190 144 370 176 T 730 162 T 900 148" fill="none" stroke="url(#neon-grad)" stroke-width="1.6" stroke-opacity="0.65"/>
+
+  <!-- Circuit trace lines -->
+  <g stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.2" fill="none">
+    <path d="M 560 54 H 640 L 664 78 H 705"/>
+    <path d="M 580 168 H 655 L 678 144 H 712"/>
+  </g>
+  <circle cx="560" cy="54" r="3" fill="#00e5ff" class="glow-badge"/>
+  <circle cx="580" cy="168" r="3" fill="#ec4899" class="glow-badge"/>
+
+  <!-- 3D Isometric Wireframe Cube (echoing 3D-Drawing) -->
+  <g class="cube-group">
+    <!-- Coordinate axes -->
+    <line x1="760" y1="114" x2="760" y2="34" stroke="#38bdf8" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.6"/>
+    <line x1="760" y1="114" x2="844" y2="162" stroke="#ec4899" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.6"/>
+    <line x1="760" y1="114" x2="676" y2="162" stroke="#22c55e" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.6"/>
+
+    <!-- Isometric Cube -->
+    <polygon points="760,52 814,83 814,145 760,176 706,145 706,83" fill="url(#cube-grad)" stroke="#38bdf8" stroke-width="1.6"/>
+    <polyline points="706,83 760,114 814,83" fill="none" stroke="#818cf8" stroke-width="1.4"/>
+    <line x1="760" y1="114" x2="760" y2="176" stroke="#818cf8" stroke-width="1.4"/>
+    <polyline points="706,145 760,114 814,145" fill="none" stroke="#38bdf8" stroke-width="0.9" stroke-opacity="0.4" stroke-dasharray="3 3"/>
+
+    <!-- Vertices -->
+    <circle cx="760" cy="52" r="3.5" fill="#00e5ff"/>
+    <circle cx="814" cy="83" r="3" fill="#818cf8"/>
+    <circle cx="706" cy="83" r="3" fill="#818cf8"/>
+    <circle cx="760" cy="114" r="4" fill="#ffffff"/>
+    <circle cx="760" cy="176" r="3.5" fill="#ec4899"/>
+    <text x="768" y="42" font-size="9.5" fill="#38bdf8" class="mono">Y</text>
+    <text x="846" y="166" font-size="9.5" fill="#ec4899" class="mono">X</text>
+    <text x="664" y="166" font-size="9.5" fill="#4ade80" class="mono">Z</text>
+  </g>
+
+  <!-- Status Pill -->
+  <g class="glow-badge">
+    <rect x="46" y="34" width="212" height="24" rx="12" fill="#0f172a" stroke="#00e5ff" stroke-opacity="0.7" stroke-width="1"/>
+    <circle cx="62" cy="46" r="4" fill="#00e5ff"/>
+    <text x="74" y="50" font-size="11" fill="#e0f2fe" font-weight="600" class="mono">BUILDING CREATIVE TOOLS</text>
+  </g>
+
+  <!-- Title & Handle -->
+  <text x="46" y="110" font-size="44" fill="#ffffff" class="title">[::Coding.cpp]</text>
+  <rect x="372" y="80" width="124" height="28" rx="6" fill="#6366f1" fill-opacity="0.24" stroke="#818cf8" stroke-width="1"/>
+  <text x="386" y="99" font-size="14" fill="#c7d2fe" font-weight="600" class="mono">@Hsieh-hulk</text>
+
+  <!-- Concise Tagline -->
+  <text x="46" y="148" font-size="15.5" fill="#e2e8f0" font-weight="500" class="sub">Creative Developer · 3D Web, Arcade Games &amp; Desktop Utilities</text>
+  <text x="46" y="174" font-size="13.5" fill="#94a3b8" class="sub">全端與互動工具開發者 · 從 WebGL 畫布到系統級桌面應用</text>
+
+  <!-- Outer neon border -->
+  <rect x="0.5" y="0.5" width="899" height="229" rx="13.5" fill="none" stroke="url(#neon-grad)" stroke-opacity="0.45" stroke-width="1"/>
+</svg>

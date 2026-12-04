@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="900" height="100" role="img" aria-label="[::Coding.cpp] Footer Wave">
+  <defs>
+    <linearGradient id="footer-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#171232"/>
+    </linearGradient>
+    <linearGradient id="footer-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.2"/>
+      <stop offset="35%" stop-color="#38bdf8" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#818cf8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.2"/>
+    </linearGradient>
+    <pattern id="footer-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#38bdf8" fill-opacity="0.14"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="900" height="100" rx="12" fill="url(#footer-bg)"/>
+  <rect width="900" height="100" rx="12" fill="url(#footer-dots)"/>
+
+  <path d="M 0 38 Q 225 12 450 38 T 900 32 L 900 100 L 0 100 Z" fill="#0f172a" fill-opacity="0.65"/>
+  <path d="M 0 38 Q 225 12 450 38 T 900 32" fill="none" stroke="url(#footer-line)" stroke-width="1.8"/>
+
+  <text x="450" y="70" text-anchor="middle" font-size="12.5" fill="#94a3b8" class="mono">
+    <tspan fill="#38bdf8">[::Coding.cpp]</tspan> · Built with curiosity by <tspan fill="#e2e8f0" font-weight="600">Hsieh-hulk</tspan>
+  </text>
+
+  <rect x="0.5" y="0.5" width="899" height="99" rx="11.5" fill="none" stroke="url(#footer-line)" stroke-opacity="0.45" stroke-width="1"/>
+</svg>

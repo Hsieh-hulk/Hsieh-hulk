@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150" width="420" height="150" role="img" aria-label="Hen_Hen-Upwards Project Cover">
+  <defs>
+    <linearGradient id="bg-hen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#1a1333"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-weight: 700; }
+    </style>
+  </defs>
+  <rect width="420" height="150" rx="10" fill="url(#bg-hen)"/>
+  <rect x="0.5" y="0.5" width="419" height="149" rx="9.5" fill="none" stroke="#334155" stroke-width="1"/>
+
+  <!-- Arcade Pixel Platforms & Jump Arc -->
+  <g transform="translate(260, 24)">
+    <rect x="14" y="86" width="54" height="10" rx="2" fill="#38bdf8" fill-opacity="0.85"/>
+    <rect x="74" y="56" width="54" height="10" rx="2" fill="#818cf8" fill-opacity="0.85"/>
+    <rect x="28" y="24" width="54" height="10" rx="2" fill="#facc15" fill-opacity="0.9"/>
+    <path d="M 41 84 Q 56 42 100 54" fill="none" stroke="#facc15" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <!-- Pixel Chick Block -->
+    <rect x="92" y="34" width="16" height="16" rx="2" fill="#fde047"/>
+    <rect x="104" y="39" width="4" height="3" fill="#f97316"/>
+    <rect x="100" y="37" width="2" height="2" fill="#0f172a"/>
+  </g>
+
+  <rect x="20" y="20" width="132" height="22" rx="11" fill="#0f172a" stroke="#facc15" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="32" y="34.5" font-size="10" fill="#fde047" font-weight="600" class="mono">CANVAS 2D · 120HZ</text>
+
+  <text x="20" y="82" font-size="22" fill="#f8fafc" class="sans">Hen_Hen-Upwards</text>
+  <text x="20" y="106" font-size="12" fill="#94a3b8" class="mono">Retro Arcade Jump Game</text>
+  <rect x="20" y="122" width="44" height="3" rx="1.5" fill="#facc15"/>
+  <rect x="68" y="122" width="22" height="3" rx="1.5" fill="#ec4899"/>
+</svg>
