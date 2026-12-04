@@ -157,14 +157,14 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Hsieh-hulk&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&bg_color=0f172a&title_color=38bdf8&icon_color=818cf8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Hsieh-hulk&show_icons=true&theme=default&hide_border=true&border_radius=10&bg_color=f8fafc&title_color=0369a1&icon_color=4f46e5" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=Hsieh-hulk&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&bg_color=0f172a&title_color=38bdf8&icon_color=818cf8" alt="GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hsieh-hulk&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hsieh-hulk&theme=default" />
+    <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hsieh-hulk&theme=github_dark" alt="GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hsieh-hulk&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&bg_color=0f172a&title_color=38bdf8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hsieh-hulk&layout=compact&theme=default&hide_border=true&border_radius=10&bg_color=f8fafc&title_color=0369a1" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hsieh-hulk&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&bg_color=0f172a&title_color=38bdf8" alt="Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hsieh-hulk&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hsieh-hulk&theme=default" />
+    <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hsieh-hulk&theme=github_dark" alt="Top Languages" />
   </picture>
 </div>
 
