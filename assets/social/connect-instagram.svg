@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 166 68" width="166" height="68" role="img" aria-label="Instagram @hsieh_hulk56">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#131c33"/>
+    </linearGradient>
+    <linearGradient id="ig-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <clipPath id="clip-card">
+      <rect width="166" height="68" rx="10"/>
+    </clipPath>
+    <style>
+      .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-weight: 600; }
+      .handle { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip-card)">
+    <rect width="166" height="68" rx="10" fill="url(#card-bg)"/>
+    <rect x="0" y="65.5" width="166" height="2.5" fill="url(#ig-accent)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="165" height="67" rx="9.5" fill="none" stroke="#334155" stroke-width="1"/>
+
+  <!-- Icon badge -->
+  <rect x="12" y="11" width="24" height="24" rx="6" fill="#ec4899" fill-opacity="0.16" stroke="#ec4899" stroke-opacity="0.45" stroke-width="1"/>
+  <rect x="17.5" y="16.5" width="13" height="13" rx="3.5" fill="none" stroke="#f472b6" stroke-width="1.4"/>
+  <circle cx="24" cy="23" r="3" fill="none" stroke="#f472b6" stroke-width="1.4"/>
+  <circle cx="27.8" cy="19.2" r="0.9" fill="#f472b6"/>
+
+  <!-- Platform title -->
+  <text x="43" y="27" font-size="13" fill="#f8fafc" class="label">Instagram</text>
+
+  <!-- Subtle external arrow -->
+  <path d="M 146 21 L 152 15 M 147 15 H 152 V 20" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Handle -->
+  <text x="12" y="52" font-size="11.5" fill="#94a3b8" class="handle">@hsieh_hulk56</text>
+</svg>

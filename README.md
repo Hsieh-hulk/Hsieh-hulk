@@ -182,19 +182,7 @@
 ## Connect · 社群與聯絡管道
 
 <div align="center">
-  <a href="mailto:hulk56.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-hulk56.dev%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=1e293b" alt="Email" />
-  </a>
-  <img src="https://img.shields.io/badge/Discord-algodog-0f172a?style=for-the-badge&logo=discord&logoColor=5865F2&labelColor=1e293b" alt="Discord algodog" />
-  <a href="https://www.instagram.com/hsieh_hulk56">
-    <img src="https://img.shields.io/badge/Instagram-hsieh__hulk56-0f172a?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=1e293b" alt="Instagram" />
-  </a>
-  <a href="https://x.com/yingjingzhongz7">
-    <img src="https://img.shields.io/badge/X-yingjingzhongz7-0f172a?style=for-the-badge&logo=x&logoColor=ffffff&labelColor=1e293b" alt="X" />
-  </a>
-  <a href="https://github.com/Hsieh-hulk">
-    <img src="https://img.shields.io/badge/GitHub-Hsieh--hulk-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=1e293b" alt="GitHub" />
-  </a>
+  <a href="mailto:hulk56.dev@gmail.com"><img src="./assets/social/connect-email.svg" alt="Email: hulk56.dev@gmail.com" width="154" /></a>&nbsp;<a href="https://discord.com/users/788380036918804510"><img src="./assets/social/connect-discord.svg" alt="Discord: algodog" width="154" /></a>&nbsp;<a href="https://www.instagram.com/hsieh_hulk56"><img src="./assets/social/connect-instagram.svg" alt="Instagram: @hsieh_hulk56" width="154" /></a>&nbsp;<a href="https://x.com/yingjingzhongz7"><img src="./assets/social/connect-x.svg" alt="X: @yingjingzhongz7" width="154" /></a>&nbsp;<a href="https://github.com/Hsieh-hulk"><img src="./assets/social/connect-github.svg" alt="GitHub: @Hsieh-hulk" width="154" /></a>
 </div>
 
 <br />

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 166 68" width="166" height="68" role="img" aria-label="GitHub @Hsieh-hulk">
+  <defs>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#131c33"/>
+    </linearGradient>
+    <clipPath id="clip-card">
+      <rect width="166" height="68" rx="10"/>
+    </clipPath>
+    <style>
+      .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-weight: 600; }
+      .handle { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip-card)">
+    <rect width="166" height="68" rx="10" fill="url(#card-bg)"/>
+    <rect x="0" y="65.5" width="166" height="2.5" fill="#38bdf8"/>
+  </g>
+  <rect x="0.5" y="0.5" width="165" height="67" rx="9.5" fill="none" stroke="#334155" stroke-width="1"/>
+
+  <!-- Icon badge -->
+  <rect x="12" y="11" width="24" height="24" rx="6" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+  <path d="M 24 16.5 A 6.5 6.5 0 0 0 21.95 29.15 C 22.27 29.21 22.39 29.01 22.39 28.84 V 27.64 C 20.6 28.03 20.22 26.88 20.22 26.88 C 19.93 26.14 19.51 25.94 19.51 25.94 C 18.92 25.54 19.55 25.55 19.55 25.55 C 20.2 25.6 20.54 26.22 20.54 26.22 C 21.12 27.21 22.05 26.92 22.42 26.76 C 22.48 26.34 22.65 26.05 22.84 25.89 C 21.41 25.73 19.9 25.18 19.9 22.71 C 19.9 22.01 20.15 21.44 20.56 20.99 C 20.49 20.83 20.27 20.17 20.62 19.29 C 20.62 19.29 21.16 19.12 22.4 19.95 A 6.1 6.1 0 0 1 25.6 19.95 C 26.84 19.12 27.38 19.29 27.38 19.29 C 27.73 20.17 27.51 20.83 27.44 20.99 C 27.85 21.44 28.1 22.01 28.1 22.71 C 28.1 25.19 26.59 25.73 25.15 25.89 C 25.39 26.09 25.6 26.49 25.6 27.1 V 28.84 C 25.6 29.01 25.72 29.22 26.05 29.15 A 6.5 6.5 0 0 0 24 16.5 Z" fill="#38bdf8"/>
+
+  <!-- Platform title -->
+  <text x="43" y="27" font-size="13" fill="#f8fafc" class="label">GitHub</text>
+
+  <!-- Subtle external arrow -->
+  <path d="M 146 21 L 152 15 M 147 15 H 152 V 20" fill="none" stroke="#64748b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Handle -->
+  <text x="12" y="52" font-size="11.5" fill="#94a3b8" class="handle">@Hsieh-hulk</text>
+</svg>
