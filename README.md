@@ -132,23 +132,7 @@
 ## Tech Stack & Tools · 技術棧矩陣
 
 <div align="center">
-
-**Languages 程式語言**  
-![C++](https://img.shields.io/badge/C%2B%2B-0f172a?style=for-the-badge&logo=cplusplus&logoColor=38bdf8&labelColor=1e293b)
-![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=1e293b)
-![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=1e293b)
-![C#](https://img.shields.io/badge/C%23-0f172a?style=for-the-badge&logo=dotnet&logoColor=a78bfa&labelColor=1e293b)
-![Python](https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=60a5fa&labelColor=1e293b)
-
-**Frontend, 3D & Runtime 前端與執行環境**  
-![React](https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=1e293b)
-![Three.js](https://img.shields.io/badge/Three.js-0f172a?style=for-the-badge&logo=threedotjs&logoColor=ffffff&labelColor=1e293b)
-![Vite](https://img.shields.io/badge/Vite-0f172a?style=for-the-badge&logo=vite&logoColor=a855f7&labelColor=1e293b)
-![Node.js](https://img.shields.io/badge/Node.js-0f172a?style=for-the-badge&logo=nodedotjs&logoColor=4ade80&labelColor=1e293b)
-![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5&logoColor=f97316&labelColor=1e293b)
-![CSS3](https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css3&logoColor=38bdf8&labelColor=1e293b)
-![Git](https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=fb7185&labelColor=1e293b)
-
+  <img src="./assets/tech-stack.svg" alt="Tech Stack & Tools" width="100%" />
 </div>
 
 ---
